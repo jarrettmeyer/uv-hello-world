@@ -1,0 +1,19 @@
+[project]
+name = "uv-hello-world"
+version = "0.1.0"
+description = "This is a sample CLI project. It is only for learning more about how uv works."
+readme = "README.md"
+authors = [
+    { name = "Jarrett Meyer", email = "jarrettmeyer@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "python-dotenv>=1.1.1",
+]
+
+[project.scripts]
+uv-hello-world = "uv_hello_world:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
