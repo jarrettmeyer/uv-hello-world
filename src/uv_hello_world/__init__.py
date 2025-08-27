@@ -1,7 +1,13 @@
 import logging
 from datetime import datetime
 
+from dotenv import load_dotenv
 
+
+# Load environment.
+load_dotenv()
+
+# Configure logging.
 logging.basicConfig(
     level=logging.DEBUG,
     format="%(levelname)s: %(message)s",
